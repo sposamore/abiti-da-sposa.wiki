@@ -1,1 +1,3 @@
 tu quiere [ vestidos de novia baratos]( http://www.sposamore.com/es/62-vestidos-de-novia-economicos), tu puede buscar in nuestra colecion de vestidos 2015, el nuestro atelier es italiano, envio gratis en todo el mundo, i nuestra colecio tu puede buscar el [vestidos de novia on line](http://www.sposamore.com/es/60-vestidos-de-novia-para-embarazadas) que tu quiere. te esperamo en nuestra empresa. compra ahora click aqui por ver [vestidos de novias economico](http://www.sposamore.com/es/60-vestidos-de-novia-para-embarazadas) sposamore
+
+![vestidos de novia economico](http://www.sposamore.com/img.php?src=img/p/1/4/9/7/8/14978.jpg&w=487)
