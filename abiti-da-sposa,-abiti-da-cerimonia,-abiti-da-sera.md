@@ -1,1 +1,1 @@
-abiti da sposa, abiti da cerimonia, [abiti da sera](http://www.sposamore.com/it/42-abiti-da-sera)
+[abiti da sposa](http://www.sposamore.com), [abiti da cerimonia](http://www.sposamore.com/it/39-abiti-damigella-d-onore), [abiti da sera](http://www.sposamore.com/it/42-abiti-da-sera) i migliori vestiti che hai sempre sognato li puoi trovare solo da spsoamore atelier italiano vieni a visitare il nostro bellissimo store
