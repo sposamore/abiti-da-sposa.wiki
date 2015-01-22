@@ -1,1 +1,3 @@
 [abiti da sposa](http://www.sposamore.com), [abiti da cerimonia](http://www.sposamore.com/it/39-abiti-damigella-d-onore), [abiti da sera](http://www.sposamore.com/it/42-abiti-da-sera) i migliori vestiti che hai sempre sognato li puoi trovare solo da sposamore atelier italiano vieni a visitare il nostro bellissimo store e troverai una vasta gamma di accessori sposa, [coprispalle](http://www.sposamore.com/it/49-coprispalle-e-stole-sposa), [veli da sposa](http://www.sposamore.com/it/48-veli-sposa) e tantissimi altri accessori 
+
+![abiti da sposa economici](http://www.sposamore.com/img.php?src=img/p/1/4/2/7/6/14276.jpg&w=487)
